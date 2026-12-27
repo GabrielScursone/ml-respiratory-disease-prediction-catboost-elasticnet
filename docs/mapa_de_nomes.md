@@ -1,6 +1,6 @@
 # Mapa de nomes
 
-Correspondência entre a organização anterior, a pasta `GPT 4` com a subpasta
+Correspondência entre a organização anterior, a pasta de trabalho com a subpasta
 `figures_env_meteo_only`, e a estrutura deste repositório. Serve apenas para
 localizar arquivos durante a transição e pode ser apagado depois.
 
@@ -8,7 +8,7 @@ localizar arquivos durante a transição e pode ser apagado depois.
 
 | Nome anterior | Novo caminho |
 |---|---|
-| `Código_em_Python` e `gpt_4_FIGURAS_CLAUDE_NOVAS.py` | `src/pipeline_walkforward.py` |
+| `Código_em_Python` e a versão dele com as figuras suplementares | `src/pipeline_walkforward.py` |
 | `config_used.json` | `config/model_config.json` |
 | `0_ArPol_VarMet_Hosp_Mort_2017a2022_SP_CENARIO_COVID_ONDAS_TODOS_HOSP_MORT_CLEAN.xlsx` | `data/sp_hosp_ar_meteo_2017_2022.xlsx` |
 
