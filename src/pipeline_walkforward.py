@@ -121,13 +121,13 @@ PANDEMIC_START = "2020-03-01"
 RANDOM_SEED = 42
 SAVE_TO_DOWNLOADS = True
 USE_TIMESTAMP_RUNFOLDER = True
-RUN_FOLDER_NAME_PREFIX = "walkforward_R20_GPT3_SURGICAL_ENV_ONLY"
+RUN_FOLDER_NAME_PREFIX = "walkforward_R20_ENV_ONLY"
 
 RUN_HPO = False
 MAX_TRIALS = 8
 TIME_BUDGET_HOURS = 0.7
-OPTUNA_DB_PATH = "optuna_walkforward_r20_gpt3_surgical_env_only.db"
-OPTUNA_STUDY_NAME = "walkforward_r20_gpt3_surgical_env_only"
+OPTUNA_DB_PATH = "optuna_walkforward_r20_env_only.db"
+OPTUNA_STUDY_NAME = "walkforward_r20_env_only"
 OPTUNA_N_JOBS = 1
 HPO_FAST_FOLDS = 6
 
@@ -2023,7 +2023,7 @@ def main():
         print(json.dumps(best_cfg, ensure_ascii=False, indent=2))
     else:
         best_cfg = CURATED_CFG.copy()
-        print("\nUsando configuracao curada, baseada no GPT3 vencedor, com melhorias cirurgicas.")
+        print("\nUsando configuracao curada.")
         print(json.dumps(best_cfg, ensure_ascii=False, indent=2))
 
     out_dir = build_out_dir(tag="FINAL_SURGICAL_ENV_ONLY")
